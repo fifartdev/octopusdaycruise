@@ -4,7 +4,13 @@
       "WebFetch(domain:www.viator.com)",
       "Bash(npx create-next-app@latest . --typescript --tailwind --app --src-dir --import-alias \"@/*\" --yes)",
       "Bash(npm install:*)",
-      "Bash(npx shadcn@latest init --defaults)"
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(npx shadcn@latest add card input select textarea form tabs badge --yes)",
+      "Bash(npx shadcn@latest add form sonner --yes)",
+      "Bash(npm run:*)",
+      "Bash(npx shadcn@latest add form --yes)",
+      "Bash(npx shadcn@latest add form --overwrite --yes)",
+      "Bash(npx shadcn:*)"
     ]
   }
 }
