@@ -9,21 +9,21 @@ import { Sun, Sunset, Anchor, Waves, UtensilsCrossed, Wine, MapPin } from "lucid
 gsap.registerPlugin(ScrollTrigger);
 
 const morningItinerary = [
-  { time: "09:00", icon: MapPin, title: "Board at Kallithea Marina", desc: "Meet ALMYRA at the last pier. Our crew welcomes you aboard with refreshments." },
-  { time: "09:30", icon: Anchor, title: "Set Sail", desc: "Cast off into the Saronic Gulf. Feel the breeze as Athens fades behind you." },
-  { time: "10:30", icon: Waves, title: "Hidden Cove Swim Stop", desc: "Drop anchor at secluded Hydrousa Cove — crystal clear water, total serenity." },
-  { time: "12:00", icon: UtensilsCrossed, title: "Greek Meze on Deck", desc: "Our hostess serves a spread of traditional meze: olives, feta, grilled octopus, fresh bread." },
-  { time: "12:45", icon: Wine, title: "Wine & Relaxation", desc: "Sip local wine or cold Mythos beer as you drift along the Athenian Riviera." },
-  { time: "13:30", icon: MapPin, title: "Return to Marina", desc: "Sail back with memories that last a lifetime. Transfer to your hotel available." },
+  { time: "09:30", icon: MapPin, title: "Board at Kallithea Marina", desc: "Meet ALMYRA at the last pier. Our crew welcomes you aboard with refreshments." },
+  { time: "10:00", icon: Anchor, title: "Set Sail", desc: "Cast off into the Saronic Gulf. Feel the breeze as Athens fades behind you." },
+  { time: "11:00", icon: Waves, title: "Hidden Cove Swim Stop", desc: "Drop anchor at secluded Hydrousa Cove — crystal clear water, total serenity." },
+  { time: "11:30", icon: UtensilsCrossed, title: "Greek Meze on Deck", desc: "Our hostess serves a variety of local meze, fresh fruits, and authentic snacks (as per the selected morning or sunset menu)." },
+  { time: "11:45", icon: Wine, title: "Wine & Relaxation", desc: "Sip local wine, beer, or Ouzo as you drift along the Athenian Riviera." },
+  { time: "14:00", icon: MapPin, title: "Return to Marina", desc: "Sail back with memories that last a lifetime." },
 ];
 
 const sunsetItinerary = [
   { time: "16:30", icon: MapPin, title: "Board at Kallithea Marina", desc: "Arrive at the last pier. Our crew is ready with cold drinks to kick off the evening." },
   { time: "17:00", icon: Anchor, title: "Set Sail into the Afternoon", desc: "ALMYRA slips away from the marina into the golden afternoon light." },
-  { time: "18:00", icon: Waves, title: "Swim & Snorkelling Stop", desc: "Anchor at a secluded cove for a swim in warm, turquoise-clear Saronic waters." },
-  { time: "19:00", icon: Wine, title: "Wine & Meze as the Sun Descends", desc: "Watch the horizon blaze orange and pink while savoring chilled wine and local delicacies." },
-  { time: "19:45", icon: Sunset, title: "Golden Hour Sailing", desc: "The most beautiful 45 minutes on the Aegean — sail through the sunset spectacle." },
-  { time: "20:30", icon: MapPin, title: "Return Under the Stars", desc: "Glide back to Kallithea Marina beneath a canopy of stars. Transfer available." },
+  { time: "18:00", icon: Waves, title: "Swim & Snorkelling Stop", desc: "Anchor at a secluded cove for a swim in turquoise-clear Saronic waters." },
+  { time: "18:30", icon: Wine, title: "Wine & Meze as the Sun Descends", desc: "Watch the horizon blaze orange and pink while savoring chilled wine and local delicacies." },
+  { time: "20:00", icon: Sunset, title: "Golden Hour Sailing", desc: "The most beautiful 45 minutes on the Aegean — sail through the sunset spectacle." },
+  { time: "21:00", icon: MapPin, title: "Return Under the Stars", desc: "Glide back to Kallithea Marina beneath a canopy of stars. Transfer available." },
 ];
 
 function Timeline({ items }: { items: typeof morningItinerary }) {
@@ -129,7 +129,7 @@ export function Itinerary() {
               <div className="flex items-center gap-3 mb-2">
                 <Sun className="w-5 h-5 text-aegean" />
                 <p className="text-sm font-semibold text-aegean">
-                  Departure: 09:00 · Duration: ~4.5 hours
+                  Departure: 10:00 · Duration: ~4 hours
                 </p>
               </div>
               <p className="text-muted-foreground text-sm">
@@ -145,7 +145,7 @@ export function Itinerary() {
               <div className="flex items-center gap-3 mb-2">
                 <Sunset className="w-5 h-5 text-aegean" />
                 <p className="text-sm font-semibold text-aegean">
-                  Departure: 16:30 · Duration: ~4 hours
+                  Departure: 17:00 · Duration: ~4 hours
                 </p>
               </div>
               <p className="text-muted-foreground text-sm">

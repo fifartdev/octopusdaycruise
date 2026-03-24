@@ -27,11 +27,10 @@ const sharedInclusions = [
   "Captain & Host/Hostess crew",
   "Traditional Greek meze",
   "Local wine, beer or Ouzo (2 glasses)",
-  "Unlimited water & soft drinks",
+  "Unlimited bottled water",
   "Beach towels & onboard Wi-Fi",
   "Life jackets & insurance",
-  "Hotel transfer (pick-up & drop-off)",
-  "Free cancellation up to 24 hours",
+  "Free cancellation up to 48 hours",
 ];
 
 export function Pricing() {
@@ -87,7 +86,7 @@ export function Pricing() {
                   <Sun className="w-7 h-7 text-white" />
                 </div>
                 <Badge className="bg-white/20 text-white border-0 text-xs">
-                  09:00 departure
+                  09:30 boarding
                 </Badge>
               </div>
               <h3 className="font-display text-2xl font-bold">Morning Bliss</h3>
@@ -103,11 +102,11 @@ export function Pricing() {
               <div className="flex gap-5 mb-6 text-sm text-muted-foreground">
                 <span className="flex items-center gap-1.5">
                   <Clock className="w-4 h-4 text-aegean" />
-                  ~4.5 hours
+                  ~4 hours
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Users className="w-4 h-4 text-aegean" />
-                  Max 8 guests
+                  Max 10 guests
                 </span>
               </div>
               <ul className="space-y-2.5">
@@ -147,7 +146,7 @@ export function Pricing() {
                   <Sunset className="w-7 h-7 text-white" />
                 </div>
                 <Badge className="bg-white/20 text-white border-0 text-xs">
-                  16:30 departure
+                  16:30 boarding
                 </Badge>
               </div>
               <h3 className="font-display text-2xl font-bold">Golden Hour Sunset</h3>
@@ -167,7 +166,7 @@ export function Pricing() {
                 </span>
                 <span className="flex items-center gap-1.5">
                   <Users className="w-4 h-4 text-aegean" />
-                  Max 8 guests
+                  Max 10 guests
                 </span>
               </div>
               <ul className="space-y-2.5">
@@ -195,7 +194,7 @@ export function Pricing() {
 
         {/* Fine print */}
         <p className="text-center text-muted-foreground text-xs mt-8">
-          Prices are per person. Private charter of the full boat (up to 8 guests) available upon request —
+          Prices are per person. Private charter of the full boat (up to 10 guests) available upon request —
           contact <a href="mailto:hello@octopusdaycruise.com" className="text-aegean underline underline-offset-2">hello@octopusdaycruise.com</a>
         </p>
       </div>

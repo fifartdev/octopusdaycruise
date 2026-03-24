@@ -129,7 +129,7 @@ export function BookingForm() {
           </h2>
           <p className="text-white/70 mt-3 text-base">
             Fill in the form below and we'll confirm within 24 hours. Free cancellation
-            up to 24 hours before departure.
+            up to 48 hours before departure.
           </p>
         </div>
 
@@ -244,10 +244,10 @@ export function BookingForm() {
                           </FormControl>
                           <SelectContent>
                             <SelectItem value="morning">
-                              ☀️ Morning Bliss (09:00)
+                              ☀️ Morning Bliss (10:00)
                             </SelectItem>
                             <SelectItem value="sunset">
-                              🌅 Golden Hour Sunset (16:30)
+                              🌅 Golden Hour Sunset (17:00)
                             </SelectItem>
                           </SelectContent>
                         </Select>
@@ -276,7 +276,7 @@ export function BookingForm() {
                           </SelectTrigger>
                         </FormControl>
                         <SelectContent>
-                          {Array.from({ length: 8 }, (_, i) => i + 1).map((n) => (
+                          {Array.from({ length: 10 }, (_, i) => i + 1).map((n) => (
                             <SelectItem key={n} value={String(n)}>
                               {n} {n === 1 ? "guest" : "guests"}
                             </SelectItem>
@@ -330,7 +330,7 @@ export function BookingForm() {
                 </Button>
 
                 <p className="text-center text-muted-foreground text-xs pt-1">
-                  We'll confirm within 24 hours. Free cancellation up to 24 hours before
+                  We'll confirm within 24 hours. Free cancellation up to 48 hours before
                   departure. By submitting you agree to receive booking confirmation by
                   email.
                 </p>

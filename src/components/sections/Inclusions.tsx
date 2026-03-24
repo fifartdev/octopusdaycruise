@@ -14,7 +14,6 @@ import {
   Wifi,
   ShieldCheck,
   FileCheck,
-  Car,
   CalendarX,
 } from "lucide-react";
 import { Anchor } from "lucide-react";
@@ -63,14 +62,9 @@ const inclusions = [
     desc: "Full coverage for the entire duration",
   },
   {
-    icon: Car,
-    title: "Hotel Transfer",
-    desc: "Pick-up & drop-off from your Athens hotel",
-  },
-  {
     icon: CalendarX,
     title: "Free Cancellation",
-    desc: "Full refund up to 24 hours before departure",
+    desc: "Full refund up to 48 hours before departure",
   },
 ];
 
