@@ -85,8 +85,8 @@ export function Footer() {
             </div>
             <div className="text-white/60 text-xs space-y-1">
               <p>Departures: Morning Bliss & Golden Hour Sunset</p>
-              <p>Max 8 guests per sailing</p>
-              <p>Free cancellation up to 24 hours before departure</p>
+              <p>Max 10 guests per sailing</p>
+              <p>Free cancellation up to 48 hours before departure</p>
             </div>
           </div>
         </div>
